@@ -493,6 +493,10 @@ h1 em {
   cursor: pointer;
 }
 
+.card-button img {
+  display: none;
+}
+
 .card-button-label {
   white-space: nowrap;
 }
