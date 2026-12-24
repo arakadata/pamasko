@@ -482,9 +482,15 @@ h1 em {
 }
 
 .card-button {
-  border: 0;
-  border-bottom: 1px solid #d2c6b7;
-  padding: 7px 0;
+  display: flex;
+  width: 100%;
+  min-height: 92px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #d2c6b7;
+  border-radius: 6px;
+  padding: 8px 10px 8px 14px;
   background: transparent;
   color: var(--ink);
   font-family: "Trebuchet MS", Arial, sans-serif;
@@ -493,9 +499,20 @@ h1 em {
   cursor: pointer;
 }
 
-.card-button span {
+.card-button-label {
+  white-space: nowrap;
+}
+
+.card-button-label span {
   margin-left: 8px;
   color: var(--red);
+}
+
+.card-meme {
+  width: 82px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 4px;
 }
 
 .modal[hidden] {
