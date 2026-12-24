@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fil">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Maligayang Pasko mula kay Ninong Kurt!"
+    />
+    <title>Pamasko ni Ninong Kurt</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true"></div>
+
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Pangunahing navigation">
+        <a class="brand" href="#" aria-label="Pamasko ni Ninong Kurt">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span>Pamasko ni Ninong Kurt</span>
+        </a>
+        <a class="nav-button" href="#pamasko">Tingnan ang Pamasko</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Special Christmas Gift</p>
+          <h1 id="hero-title">Maligayang Pasko,<br /><em>from Ninong Kurt!</em></h1>
+          <p class="hero-text">
+            Isang maliit na sorpresa para sa mga tao na espesyal sa puso.
+            Merry Christmas and a happy new year!
+          </p>
+          <a class="primary-button" href="#pamasko">
+            Buksan ang Pamasko
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="hero-art" aria-label="Pasko gift illustration">
+          <div class="spark spark-one">✦</div>
+          <div class="spark spark-two">✦</div>
+          <div class="spark spark-three">✦</div>
+          <div class="gift">
+            <div class="gift-lid">
+              <span class="ribbon bow-left"></span>
+              <span class="ribbon bow-right"></span>
+              <span class="ribbon bow-knot"></span>
+            </div>
+            <div class="gift-box">
+              <div class="gift-ribbon"></div>
+              <span class="tag">Merry<br />Christmas!</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gift-section" id="pamasko" aria-labelledby="gift-title">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Para sa iyo</p>
+          <h2 id="gift-title">Piliin ang iyong sorpresa</h2>
+        </div>
+
+        <div class="gift-grid">
+          <article class="gift-card" data-gift="Birthday cash surprise">
+            <div class="card-icon red" aria-hidden="true">₱</div>
+            <p class="card-number">01</p>
+            <h3>Cash Surprise</h3>
+            <p>Little help for your Christmas celebrations.</p>
+            <button type="button" class="card-button" aria-label="Piliin ang Cash Surprise">
+              Piliin <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="gift-card featured" data-gift="Holiday shopping spree">
+            <div class="popular">Most Special</div>
+            <div class="card-icon gold" aria-hidden="true">★</div>
+            <p class="card-number">02</p>
+            <h3>Shopping Spree</h3>
+            <p>Para makapili ka ng gusto mo this holiday season.</p>
+            <button type="button" class="card-button" aria-label="Piliin ang Shopping Spree">
+              Piliin <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="gift-card" data-gift="Christmas experience">
+            <div class="card-icon green" aria-hidden="true">♪</div>
+            <p class="card-number">03</p>
+            <h3>Christmas Experience</h3>
+            <p>Let's make one happy memory together.</p>
+            <button type="button" class="card-button" aria-label="Piliin ang Christmas Experience">
+              Piliin <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="gift-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-backdrop"></div>
+      <div class="modal-card">
+        <button class="modal-close" type="button" aria-label="Isara">×</button>
+        <div class="modal-icon" aria-hidden="true">🎁</div>
+        <p class="eyebrow"><span></span> Surprise selected</p>
+        <h2 id="modal-title">Ang ganda ng choice mo!</h2>
+        <p id="modal-message">Message from Ninong Kurt is on the way.</p>
+        <button class="primary-button modal-ok" type="button">Ok, thanks Ninong!</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
